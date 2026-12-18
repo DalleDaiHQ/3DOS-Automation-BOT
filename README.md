@@ -34,11 +34,11 @@ Automate your daily grind on [3DOS](https://dashboard.3dos.io/register?ref_code=
 
 1. **Clone the Repo**
 ```bash
-git clone https://github.com/DalleDai/3DOS-Automation-BOT.git
-````
+git clone https://github.com/DalleDaiHQ/3DOS-Automation-BOT.git
+```
 ```bash
 cd 3DOS-Automation-BOT
-````
+```
 
 2. **Install Required Libraries**
 
@@ -48,7 +48,7 @@ pip install -r requirements.txt
  OR
 ```bash
 pip3 install -r requirements.txt
-````
+```
 ---
 
 ## 🛠️ Configuration
@@ -94,7 +94,7 @@ python bot.py
  OR
 ```bash
 python3 bot.py
-````
+```
 
 Follow prompts to select your proxy mode and start the automation.
 
@@ -103,7 +103,7 @@ Follow prompts to select your proxy mode and start the automation.
 ## 🧩 Need Help?
 
 * Open an issue on GitHub
-* Reach out via [Telegram](https://t.me/cryptodai3)
+* Reach out via [Telegram](https://t.me/dalle_dai)
 
 ---
 
@@ -116,7 +116,7 @@ Feel free to fork and build your own farming fleet.
 
 ## Happy Farming! 🚀🌾
 
-*Brought to you by [CryptoDai3](https://t.me/cryptodai3) X [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)*
 
 ---
 
