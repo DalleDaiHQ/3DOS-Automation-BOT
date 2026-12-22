@@ -103,7 +103,7 @@ Follow prompts to select your proxy mode and start the automation.
 ## 🧩 Need Help?
 
 * Open an issue on GitHub
-* Reach out via [Telegram](https://t.me/dalle_dai)
+* Reach out via [Telegram](https://t.me/DalleDai)
 
 ---
 
@@ -116,7 +116,7 @@ Feel free to fork and build your own farming fleet.
 
 ## Happy Farming! 🚀🌾
 
-*Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/DalleDai) X [YetiDAO](https://t.me/YetiDAO)*
 
 ---
 
